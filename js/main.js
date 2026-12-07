@@ -13,7 +13,7 @@ function projectLabel(price) {
     return "" + price;
 }
 
-// Return HTML card rendered for a project object
+// Return HTML card rendered for each project object
 function cardHTML(t) {
     return `
     <div class="col-6 lg:col-3">

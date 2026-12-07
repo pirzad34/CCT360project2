@@ -22,4 +22,49 @@
     justify-content: space-between;
     padding: 20px;
     align-items: center;
+    color: black;
+}
+
+.detail-hero {
+    background-color: cyan;
+    padding: 20px;
+    text-align: center;
+    color: black;
+}
+
+.content-grid {
+    display: grid;
+    grid-template-columns: 3fr 1fr;
+    
+    
+}
+
+.main-content {
+    background-color: greenyellow;
+    padding: 20px;
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    justify-content: center;
+    color: black;
+}
+
+.main-content img {
+    max-width: 100%;
+}
+
+.meta-data {
+    background-color: yellow;
+    padding: 20px;
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    justify-content: center;
+    color: black;
+}
+
+@media (max-width:768px) {
+    .content-grid {
+        grid-template-columns: 1fr;
+    }
 }
