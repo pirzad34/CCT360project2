@@ -1,33 +1,4 @@
-// Lab 7 &8: Campus Cafe page (index.html). Test after each step.
-// If you use an AI tool, describe how you used it in a comment here.
 
-// PART B: CHANGE THE PAGE
-// - Set the h1 (#pageTitle) text to a title of your choice.
-
-const pageTitle = document.querySelector("#pageTitle");
-
-pageTitle.textContent = "Campus Cafe";
-
-// - Hide note button (#noteBtn): toggle the class d-none on #note,
-//   change the button text between "Hide note" and "Show note",
-//   and update aria-expanded.
-
-const noteInfo = document.querySelector("#note");
-const noteButton = document.querySelector("#noteBtn");
-
-noteButton.addEventListener("click",()=>{
-
-    const hideStatus = noteInfo.classList.toggle("d-none");
-
-    if(hideStatus == true){
-        noteButton.textContent = "Show note"
-        noteButton.setAttribute("aria-expanded", "false")
-    }else{
-        noteButton.textContent = "Hide note"
-        noteButton.setAttribute("aria-expanded", "true")
-    }
-
-})
 // - Dark mode button (#themeBtn): switch data-bs-theme on <html>
 //   between "light" and "dark", change its text, and update aria-pressed.
 
@@ -49,7 +20,7 @@ function priceLabel(price) {
     } else if (price < 5) {
         return "Under $5";
     }
-    return "$" + price;
+    return "" + price;
 }
 // - cardHTML(item): returns the HTML for one card
 //   (col-12 md:col-6 lg:col-4, card h-100, card-body).
@@ -57,9 +28,10 @@ function priceLabel(price) {
 //   class "save-btn", a data-id, and aria-pressed="false".
 function cardHTML(t) {
     return `
-    <div class="col-12 md:col-6 lg:col-4">
+    <div class="col-6 lg:col-3">
         <div class="card h-100">
             <div class="card-body d-flex flex-column">
+                <img src = "${t.image}" alt="Portfolio logo" width="100">
                 <h3 class="card-title">${t.title}</h3>
                 <p>${t.category} · ${priceLabel(t.price)}</p>
                 <button type="button" class="btn-solid theme-primary mt-auto save-btn"
@@ -69,15 +41,15 @@ function cardHTML(t) {
     </div>`;
 }
 // - Draw the cards into #tourList with map and join.
-const tourList = document.querySelector("#tourList");
+const projectList = document.querySelector("#projectList");
 
-tourList.innerHTML = tours.map(cardHTML).join("");
+projectList.innerHTML = items.map(cardHTML).join("");
 // - Save buttons toggle is-saved, the text Save / Saved and aria-pressed.
 //   #savedCount always shows how many items are saved.
 const savedIds = [];
 const savedCount = document.querySelector("#savedCount");
 
-tourList.addEventListener("click", event => {
+projectList.addEventListener("click", event => {
     const btn = event.target.closest(".save-btn");
     if (!btn) return;
     
@@ -93,4 +65,7 @@ tourList.addEventListener("click", event => {
     }
     savedCount.textContent = savedIds.length;
 });
+
+
+
 

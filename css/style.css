@@ -5,3 +5,21 @@
 .filter-btn.is-active {
   outline: 3px solid var(--bs-primary-border);
 }
+
+.main-nav {
+    display: flex;
+    flex-direction: row;
+    justify-content: space-between;
+    gap: 20px;
+}
+
+.footer {
+    background-color: lightgray;
+
+    padding: 20px;
+    display: flex;
+    flex-direction: row;
+    justify-content: space-between;
+    padding: 20px;
+    align-items: center;
+}
