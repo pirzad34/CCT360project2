@@ -15,7 +15,7 @@ Project cards rendered from main.js into index.html from objects in data.js usin
 
 Responsive card layout for mobile screen
 
-Contact page with appropriate
+Contact page with appropriate form display
 
 Dark Mode Feature + Saved count
 
