@@ -25,7 +25,7 @@ function cardHTML(t) {
                 <div class="d-flex gap-2 mt-auto">
                     <button type="button" class="btn-solid theme-primary mt-auto save-btn"
                     data-id="${t.id}" aria-pressed="false">Save</button>
-                    <button type="button" id="noteBtn" class="btn-subtle theme-secondary" aria-controls="note" aria-expanded="true">Details</button>
+                    <button type="button" class="btn-subtle theme-secondary" aria-controls="note" aria-expanded="true">Details</button>
                 </div>
             </div>
         </div>

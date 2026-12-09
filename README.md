@@ -23,6 +23,7 @@ Dark Mode Feature + Saved count
 
 - Portfolio logo: created myself in Canva
 - Images used in project: 
+
 https://www.columnfivemedia.com/how-to-create-a-brand-identity/
 
 https://www.yujdesigns.com/blog/ui-vs-ux-design-difference-yuj-designs/
