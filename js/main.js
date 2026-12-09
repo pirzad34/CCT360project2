@@ -9,8 +9,8 @@ themeBtn.addEventListener("click", () => {
 });
 
 // Display project description in HTML cards
-function projectLabel(price) {
-    return "" + price;
+function projectLabel(description) {
+    return "" + description;
 }
 
 // Return HTML card rendered for each project object
@@ -21,7 +21,7 @@ function cardHTML(t) {
             <div class="card-body d-flex flex-column">
                 <img src = "${t.image}" alt="Project image" width="100">
                 <h3 class="card-title">${t.title}</h3>
-                <p>${t.category} · ${projectLabel(t.price)}</p>
+                <p>${t.category} · ${projectLabel(t.description)} · ${t.month} ${t.year}</p>
                 <div class="d-flex gap-2 mt-auto">
                     <button type="button" class="btn-solid theme-primary mt-auto save-btn"
                     data-id="${t.id}" aria-pressed="false">Save</button>
